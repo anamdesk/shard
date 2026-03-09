@@ -1,0 +1,25 @@
+# --- System Files ---
+.DS_Store
+.vscode/
+Thumbs.db
+
+# --- Frontend (Svelte/Bun/Vite) ---
+node_modules/
+/build/
+/.svelte-kit/
+/package/
+.env
+.env.*
+!.env.example
+
+# File temporary saat Vite running
+vite.config.js.timestamp-*
+vite.config.ts.timestamp-*
+
+# --- Backend (Rust/Tauri) ---
+/src-tauri/target/
+/src-tauri/gen/schemas/
+
+# --- Logs ---
+*.log
+bun-debug.log*
