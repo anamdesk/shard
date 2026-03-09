@@ -6,27 +6,27 @@
 
 ---
 
-## 🚀 Core Philosophy
+## Core Philosophy
 
-* **Multi-Engine Power:** Optimized via OxiPNG, Imagequant, and WebP for both lossless and lossy compression.
-* **Native Performance:** Zero-overhead execution powered by a dedicated Rust backend.
-* **Intuitive Workflow:** A seamless, drag-and-drop experience built for the modern desktop.
-* **Privacy First:** All processing occurs locally on your machine. No cloud uploads, no tracking.
+* **Multi-Engine Power**: Optimized via OxiPNG, Imagequant, and WebP for both lossless and lossy compression.
+* **Native Performance**: Zero-overhead execution powered by a dedicated Rust backend.
+* **Intuitive Workflow**: A seamless, drag-and-drop experience built for the modern desktop.
+* **Privacy First**: All processing occurs locally on your machine. No cloud uploads, no tracking.
 
 ---
 
-## 🛠 Technology Stack
+## Technology Stack
 
 | Layer | Technology |
 | --- | --- |
 | **Backend** | Rust v1.94+ / Tauri v2 |
 | **Frontend** | SvelteKit / TypeScript |
 | **Runtime** | Bun v1.3+ |
-| **Design** | Apple Human Interface Guidelines (Glassmorphism) |
+| **Design** | Apple Human Interface Guidelines |
 
 ---
 
-## 💻 Development Setup
+## Development Setup
 
 Since your environment is already configured for Apple Silicon with dual architecture support, follow these steps to get started:
 
@@ -50,7 +50,7 @@ bun tauri dev
 
 ---
 
-## 📦 Production Build
+## Production Build
 
 Tauri compiles the Rust code into a highly optimized native binary.
 
@@ -78,7 +78,7 @@ bun tauri build
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```plaintext
 ├── src/                # SvelteKit Frontend
@@ -93,11 +93,12 @@ bun tauri build
 ├── bun.lock            # Bun Lockfile
 ├── package.json        # Frontend Dependencies
 └── vite.config.js      # Vite Configuration
+
 ```
 
 ---
 
-## 🎨 App Icon Generation
+## App Icon Generation
 
 To regenerate icons for all platforms using your source image:
 
@@ -108,5 +109,7 @@ bun tauri icon ./app-icon.png
 
 ---
 
-> **Verified Env:** Mac M1 (arm64) | Rust 1.94 | Bun 1.3 | Node 24
+> **Verified Env**: Mac M1 (arm64) | Rust 1.94 | Bun 1.3 | Node 24
 > Crafted with care by **[anamdesk](https://www.google.com/search?q=https://github.com/anamdesk)**
+
+---

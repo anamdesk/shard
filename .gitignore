@@ -19,6 +19,7 @@ vite.config.ts.timestamp-*
 # --- Backend (Rust/Tauri) ---
 /src-tauri/target/
 /src-tauri/gen/schemas/
+/src-tauri/icons/
 
 # --- Logs ---
 *.log
